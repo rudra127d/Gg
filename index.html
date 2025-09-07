@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🎉 जन्मदिन की शुभकामनाएँ</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('background1.jpg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Segoe UI', sans-serif;
+      color: yellow;
+      overflow: hidden;
+    }
+
+    .content {
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+      font-size: 1.2em;
+      line-height: 1.6;
+      background: rgba(0,0,0,0.5);
+      border-radius: 20px;
+      animation: fadeIn 2s ease-in-out;
+      margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .typing {
+      display: inline-block;
+      white-space: nowrap;
+      border-right: 2px solid rgba(255,255,255,0.75);
+      overflow: hidden;
+      animation: typing 4s steps(40, end), blink 0.8s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    .heart {
+      position: fixed;
+      width: 20px;
+      height: 15px;
+      background: red;
+      transform: rotate(45deg);
+      animation: fall 25s linear infinite;
+      opacity: 0.7;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 15px;
+      height: 15px;
+      background: red;
+      border-radius: 50%;
+    }
+
+    .heart::before {
+      top: -7.5px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: -7.5px;
+      top: 0;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-100px) rotate(45deg); }
+      100% { transform: translateY(100vh) rotate(45deg); }
+    }
+
+    .reveal-box {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .reveal-button {
+      padding: 10px 20px;
+      background-color: #ff4081;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+     
+  <script>
+    // Heart rain animation
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = Math.random() * 3 + 7 + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 1000000);
+    } 
+    
+    .reveal-message {
+      margin-top: 20px;
+      display: none;
+      font-size: 1.3em;
+      font-style: italic;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="content">
+    <h1 class="typing">🎉 जन्मदिन की शुभकामनाएँ सृष्टि जी 💖</h1>
+    <p>आपका होना मेरे जीवन की सबसे खूबसूरत सौगातों में से एक है।</p>
+    <p>आपकी मुस्कान मेरे दिल को सुकून देती है और आपकी बातें मेरे जीवन को मायने देती हैं।</p>
+    <p>इस खास दिन पर मैं दिल से दुआ करता हूँ कि—</p>
+    <p>✨ आपका हर दिन नई खुशियों से भरा हो,<br>
+       🌸 हर ख्वाब पूरा हो,<br>
+       💫 हर मोड़ पर सफलता मिले,<br>
+       💕 और आपका जीवन हमेशा प्यार, सम्मान और मुस्कान से सजा रहे।</p>
+    <p>आप जैसी खुबसूरत दोस्त इस दुनिया में बहुत कम होती हैं — जिनके दिल में अपनापन हो, </p>
+    <p><strong>आपका जन्मदिन मेरे लिए भी किसी त्योहार से कम नहीं है।</strong></p>
+    <p>🎂 जन्मदिन की ढेरों शुभकामनाएँ! आप हमेशा खुश रहें। 🌹</p>
+    <p>❤️  ❤️</p>
+
+    <div class="reveal-box">
+      <button class="reveal-button" onclick="document.getElementById('reveal').style.display='block';">Tap to Reveal</button>
+      <div class="reveal-message" id="reveal">अगर आप साथ हो तो हर लम्हा खास बन जाता है... 💖
+      </p>
+      <p>‌आप मेरी दुआओं का जवाब नहीं, मेरी दुआ ही हो। 🌹</p>
+      <p>शायद यह जिंदगी इतनी हसीन इसलिए है... क्योंकि इसमॆ "आप" हो।</p>
+      <p>जब आपकॆ चेहरे पर मुस्कान होती है, तो मेरी सारी परेशानियाँ गायब हो जाती हैं।</p>
+      <p>आप सिर्फ एक नाम नहीं, मेरी हर दुआ का असर हो।</p>
+      <p>❤️ "पल-पल दिल के पास आप रहती हो..." ❤️</p>। ❤️"</div>
+    <div class="name">Mishra Ji ❤️</div>
+
+    <!-- Thank You Message -->
+    <div class="thank-you">
+      <p>आपके आने से मेरी ज़िन्दगी बदल गई।<br>
+      आपने जो अपनापन, जो मुस्कान, जो समझदारी दी — वो सब इस दिल के सबसे कोमल कोने में बस गई है।</p>
+
+      <p><strong>शुक्रिया...</strong> मेरी दुनिया को और भी खूबसूरत बनाने के लिए,<br>
+      मेरी हर खामोशी को समझने के लिए,<br>
+      और मेरी ज़िन्दगी में होने के लिए।</p>
+
+  <script>
+    // Heart rain animation
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = Math.random() * 3 + 7 + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 1000000);
+    }
+    setInterval(createHeart, 1000);
+  </script>
+</body>
+</html>
